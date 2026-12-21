@@ -1,0 +1,36 @@
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment variables & secrets (e.g. future notification tokens)
+.env
+.env.*
+!.env.example
+
+# Runtime data, MOPS caches, personal paper-trading ledger & logs
+data/*
+!data/.gitkeep
+
+# Generated scan reports
+reports/*
+!reports/.gitkeep
+
+# Personal local notes (never push interview cheat sheet)
+INTERVIEW_PREP.md
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
